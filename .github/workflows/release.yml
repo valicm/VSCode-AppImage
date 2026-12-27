@@ -30,7 +30,7 @@ jobs:
             Name=VSCode
             GenericName=VSCode
             Comment=Code Editing. Redefined.
-            Exec=code --unity-launch %F
+            Exec=code %F
             Icon=code
             Categories=TextEditor;Development;IDE;
             StartupWMClass=code
